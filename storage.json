@@ -1,0 +1,38 @@
+{
+  "clothes": {
+    "children": {
+      "child_2013": {
+        "name": "Alva",
+        "current_size": null,
+        "items": [],
+        "last_checked_size": "2026-03-27"
+      },
+      "child_2016": {
+        "name": "Liam",
+        "current_size": null,
+        "items": [],
+        "last_checked_size": "2026-03-27"
+      },
+      "child_2019": {
+        "name": "Elliot",
+        "current_size": null,
+        "items": [],
+        "last_checked_size": "2026-03-27"
+      }
+    },
+    "adults": {
+      "mom": {
+        "current_size": null,
+        "items": []
+      },
+      "dad": {
+        "current_size": null,
+        "items": []
+      }
+    }
+  },
+  "food": {
+    "dry_goods": []
+  },
+  "equipment": []
+}
